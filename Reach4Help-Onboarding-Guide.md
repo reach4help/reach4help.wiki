@@ -1,5 +1,3 @@
-# Reach4Help Onboarding Guide
-
 ![](https://i.imgur.com/G0uKsCF.png)
 
 Thank you for your interest in helping out with our project! This wiki will detail the steps you need to take to onboard to the project.
