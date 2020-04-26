@@ -3,11 +3,11 @@
 Thank you for your interest in helping out with our project! This wiki will detail the steps you need to take to onboard to the project.
 
 ## Onboading Steps
-- [ ] 1. Read through [Current Key Projects]() (add link)
+- [ ] 1. Read through [Current Key Projects](https://github.com/reach4help/reach4help/wiki/Reach4Help-Onboarding-Guide#current-key-projects)
 - [ ] 2. Join our [Slack](https://reach4help.slack.com/join/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg#/) Channel (Our primary communication channel)
 - [ ] 3. Fill out the [onboarding form](https://airtable.com/shr9WK5lm36pE3ESr) to help us align your skills to our needs (and keep track of all the volunteers)
-- [ ] 4. Read through the [Teams]() Section (add link) and decide which team(s) you would like to join. Then follow the next couple steps to get access to the teams
-  - [ ] 4.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams]() Section (add link))
+- [ ] 4. Read through the [Teams](https://github.com/reach4help/reach4help/wiki) Section and decide which team(s) you would like to join. Then follow the next couple steps to get access to the teams
+  - [ ] 4.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams](https://github.com/reach4help/reach4help/wiki) Section)
   - [ ] 4.2 Request Access
   **Marketing Team:** Ask your team leads for [Marketing Drive](https://drive.google.com/corp/drive/folders/1tasInC982MzeASF8FHxrQWSumlvdGo1W) and [Canva](https://airtable.com/tbl49VrZK2pLnfcqw/viwxMdZOu94RXaghg?blocks=hide) Access
   **Backend, Frontend Teams:** Ask your team leads for [Github](https://github.com/reach4help) access 
@@ -64,6 +64,7 @@ Our interactive map serves as a central repository for the global mutual-aid mov
 * **Security (`#team-security`, `@Mathieu Deous`)**
   
 * **Legal**
+
   We need help writing our Privacy Policies, leading GDPR compliance efforts, etc...
       
 
