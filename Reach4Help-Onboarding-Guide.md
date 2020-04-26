@@ -60,7 +60,7 @@ Our interactive map serves as a central repository for the global mutual-aid mov
   
   Related to the **Organization Research** role above, we need volunteer to reach out and manage communication with each of the identified organizations or groups so that more organizations can know about Reach4Help and willing to work with us.
   
-* **Community Managers (`@Sam Lanning`, `@Joseph Ashwin Kottapurath`??)**
+* **Community Managers (`@Sam Lanning`, `@Joseph Ashwin Kottapurath`, `@Pedro Filipe`)**
   
   We have a large volume of users joining and hoping to volunteer for the project. We need someone to warmly welcome newcomers to the project and ensure there is as little friction as possible for the new volunteers, so that they are able to provide valuable contributions as quickly as possible!
   * Help engage and onboard incoming volunteers
