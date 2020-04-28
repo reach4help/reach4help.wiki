@@ -85,6 +85,8 @@ There are currently a number of recurring meetings to keep the project moving fo
 
 
 ## Important Resources
+[Reach4Help Map Data Entry Guide](https://docs.google.com/document/d/1CIi9ICN3lSDUp893rcCLgcfMa6hRy2_n5RV35p2EH7s/edit?ts=5ea76b75#heading=h.tntk87x4em19)
+
 [Onboarding Guide](https://docs.google.com/document/d/1VheuH9dvIeJOURAbInTjp23ed06Ou94tUHQKNp01DNk/edit#) for Outreach/PR Team
 
 [Meeting Notes Google Drive folder](https://drive.google.com/drive/u/1/folders/18Vg4e-OCuE9_bejf8kmhzc6dySC4T6KK) (Publically Accessible)
