@@ -85,7 +85,7 @@ There are currently a number of recurring meetings to keep the project moving fo
 
 
 ## Important Resources
-[Reach4Help Map Data Entry Guide](https://docs.google.com/document/d/1CIi9ICN3lSDUp893rcCLgcfMa6hRy2_n5RV35p2EH7s/edit?ts=5ea76b75#heading=h.tntk87x4em19) for populating new organizations data into the [Mutual Aid Map](https://map.reach4help.org/?map=40.50557780927837%2C-89.87343211855669%2C3)
+[Reach4Help Map Data Entry Guide](https://docs.google.com/document/d/1GeMjcN0J-zCwVpve-m56VGBaM0GYfx32Jj_oxgiMJ7g/edit) for populating new organizations data into the [Mutual Aid Map](https://map.reach4help.org/?map=40.50557780927837%2C-89.87343211855669%2C3)
 
 [Onboarding Guide](https://docs.google.com/document/d/1VheuH9dvIeJOURAbInTjp23ed06Ou94tUHQKNp01DNk/edit#) for Outreach/PR Team
 
