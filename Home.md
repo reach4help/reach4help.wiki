@@ -3,7 +3,7 @@
 Thank you for your interest in helping out with our project! This wiki will detail the steps you need to take to onboard to the project.
 
 ## Onboading Steps
-- [ ] 1. Read through [Current Key Projects](https://github.com/reach4help/reach4help/wiki/Reach4Help-Onboarding-Guide#current-key-projects)
+- [ ] 1. Read through [Current Key Projects](#current-key-projects)
 - [ ] 2. Join our [Slack](https://reach4help.slack.com/join/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg#/) Channel (Our primary communication channel)
 - [ ] 3. Fill out the [onboarding form](https://airtable.com/shr9WK5lm36pE3ESr) to help us align your skills to our needs (and keep track of all the volunteers)
 - [ ] 4. Read through the [Teams](https://github.com/reach4help/reach4help/wiki) Section and decide which team(s) you would like to join. Then follow the next couple steps to get access to the teams
@@ -11,9 +11,9 @@ Thank you for your interest in helping out with our project! This wiki will deta
   - [ ] 4.2 Request Access 
   - **Marketing Team:** Ask your team leads for [Marketing Drive](https://drive.google.com/corp/drive/folders/1tasInC982MzeASF8FHxrQWSumlvdGo1W) and [Canva](https://airtable.com/tbl49VrZK2pLnfcqw/viwxMdZOu94RXaghg?blocks=hide) Access 
   - **Backend, Frontend Teams:** Ask your team leads for [Github](https://github.com/reach4help) access 
-  - [ ] 4.3 Read the team onboarding guide if there is one. Check out the team onboarding guides linked in the [Important Resources](https://github.com/reach4help/reach4help/wiki/Reach4Help-Onboarding-Guide#important-resources) Section. 
-  - [ ] 4.4 Add team meetings to your calendar. Current meetings are included in the [Meeting Cadence](https://github.com/reach4help/reach4help/wiki/Reach4Help-Onboarding-Guide#meeting-cadence) Section. Keep in mind that you don't have to join all the meetings, we understand that people can be busy.
-- [ ] 5. You'all set! For more information, please check out the [Important Resources](https://github.com/reach4help/reach4help/wiki/Reach4Help-Onboarding-Guide#important-resources) Section. 
+  - [ ] 4.3 Read the team onboarding guide if there is one. Check out the team onboarding guides linked in the [Important Resources](#important-resources) Section. 
+  - [ ] 4.4 Add team meetings to your calendar. Current meetings are included in the [Meeting Cadence](#meeting-cadence) Section. Keep in mind that you don't have to join all the meetings, we understand that people can be busy.
+- [ ] 5. You'all set! For more information, please check out the [Important Resources](#important-resources) Section. 
 
 If you have trouble joining Slack or not sure who to reach out to, feel free to reach out to [placeholder] via (Slack) or (email)
 
