@@ -92,3 +92,5 @@ There are currently a number of recurring meetings to keep the project moving fo
 [Meeting Notes Google Drive folder](https://drive.google.com/drive/u/1/folders/18Vg4e-OCuE9_bejf8kmhzc6dySC4T6KK) (Publically Accessible)
 
 [Reach4Help Official Website](https://reach4help.org/)
+
+[2020 Technical Specification](2020-Redesign-Techical-Specification)
