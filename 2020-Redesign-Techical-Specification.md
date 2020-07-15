@@ -11,10 +11,10 @@
 2. [Use Case Diagram]()
 3. [Use Cases and Collaboration Diagrams / Figma Flow]()
    1. Base User // Common Functionality
-      1. View Offers
-      2. Search Offers
-      3. View Requests
-      4. Search Requests
+      1. View Shareables
+      2. Search Shareables
+      3. View Solicitations
+      4. Search Solicitations
       5. Data Visibility
          1. Authorized User sees personal data.
          2. Unauthorized User sees nothing  
@@ -47,8 +47,8 @@
 
 
    4. Admin
-      1. Delete Request
-      2. Delete Offer
+      1. Delete Solicitation
+      2. Delete Shareable
       3. Delete User
    
    5. Business Entities  -- BOs must be NOUNS "request" and "offer" are verbs as well as nouns
