@@ -21,6 +21,8 @@
 
    2. Unauthorized User
       1. Authenticate
+      2. Login
+      3. Register
    
    3. Authorized User
       1. Solicitations  (Was "Request")
