@@ -1,3 +1,122 @@
 # 2020 Redesign Techical Specification
 
-hiiii  iiiiiiiii
+## Table of Contents
+1. [Introduction]()
+    1.1. Proposal
+    1.2. Technical Introduction
+        1.2.1. Purpose
+        1.2.2. Scope
+        1.2.3. Acronyms and Abbreviations
+        1.2.4. Summary
+2. [Use Case Diagram]()
+3. [Use Cases and Collaboration Diagrams / Figma Flow]()
+   1. Base User // Common Functionality
+      1. View Offers
+      2. Search Offers
+      3. View Requests
+      4. Search Requests
+      5. Data Visibility
+         1. Authorized User sees personal data.
+         2. Unauthorized User sees nothing  
+
+   2. Unauthorized User
+      1. Authenticate
+   
+   3. Authorized User
+      1. Solicitations
+         1. Create New Solicitation
+         2. View Solicitation
+         3. Search Solitications
+         4. Respond to Offer
+         5. 
+      2. 
+ 
+
+
+      3. Create New Shar
+      4. View Offers
+      5. Search Offers
+      6. Respond to Request
+      7. 
+      8.  Timeline Interactions with Offer
+      9.  View Timeline
+      10. Communicate with Other User
+
+
+   4. Admin
+      1. Delete Request
+      2. Delete Offer
+      3. Delete User
+   
+   
+    2.1.1.
+        2.2. Collaboration Diagrams
+            2.2.1. SHAREABLE: READ
+                2.2.1.1. ViewShareable
+                2.2.1.2. SearchShareables
+            2.2.2. ACCOUNT CONTROL: EXTERNAL
+                2.2.2.1. Login
+                2.2.2.2. Register
+                2.2.2.3. RecoverPassword
+            2.2.3. ACCOUNT CONTROL: INTERNAL
+    2.2.3.1 EditProfile
+    2.2.3.2. EditSchedule
+    2.2.3.3. RenewMembership
+    2.2.3.4. ChangePassword
+    2.2.3.5. Logout
+    2.2.3.6. DeleteAccount
+            2.2.4. SHAREABLE: CREATE, UPDATE, DELETE
+    2.2.4.1 AddShareable
+    2.2.4.2. EditShareable
+    2.2.4.3. DeleteShareable
+            2.2.5. SHAREABLE: ANNOTATE
+                2.2.5.1. RateShareable
+                2.2.5.2. CommentOnShareable
+                2.2.5.3. DeleteComment
+            2.2.6. COMMUNICATIONS
+                2.2.6.1. SendMessage
+                2.2.6.2. ReadMessage
+                2.2.6.3. DeleteMessage
+                2.2.6.4. BlockUser
+    1. Class Definitions and Diagrams
+        3.1. User and Subclasses
+            3.1.1. User and Subclasses Diagram
+            3.1.2. User Definition
+            3.1.3. Guttersnipe Definition
+            3.1.4. Caretaker Definition
+        3.2. Shareable and Parts
+            3.2.1. Shareable and Parts
+            3.2.2. Shareable Definition
+            3.2.3. Time Definition,
+            3.2.4. Thing Defintition
+        3.3. 3.3.ER Class Diagram
+    2. Screenshots from 0.2 release and Future Wireframes
+        4.1. Front Page
+        4.2. Create Shareable Wizard
+            4.2.1. CreateShareable: Start
+            4.2.2. CreateShareable: Instructions
+            4.2.3. CreateShareable: Describe
+            4.2.4. CreateShareable: Classify (I)
+            4.2.5. CreateShareable: Classify(2)
+            4.2.6. CreateShareable: Map
+            4.2.7. CreateShareable: Schedule (1)
+            4.2.8. CreateShareable: Schedule (2)
+            4.2.9. CreateShareable: Schedule (3)
+        4.3. SearchShareable
+            4.3.1. SearchShareable:	ResultList
+            4.3.2. SearchShareable:	ResultCalendar
+            4.3.3. SearchShareable:	ResultMap
+            4.3.4. SearchShareable:	SearchByCategory
+            4.3.5. SearchShareable:	SearchByTag
+            4.3.6. SearchSharable: SearchByLocation
+            4.3.7. SearchShareable: SearchByTime
+        4.4. Authentication
+            4.4.1. SignIn
+            4.4.2. SignUp
+        4.5. Documentation
+            4.5.1. Mission Page
+            4.5.2. FAQ
+            4.5.3. Presentation (2013)
+                4.5.3.1. Start
+                4.5.3.2. Objective
+                4.5.3.3. Audience
