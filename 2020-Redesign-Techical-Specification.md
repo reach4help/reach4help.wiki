@@ -23,24 +23,27 @@
       1. Authenticate
    
    3. Authorized User
-      1. Solicitations
+      1. Solicitations  (Was "Request")
          1. Create New Solicitation
          2. View Solicitation
          3. Search Solitications
-         4. Respond to Offer
-         5.  Timeline Interactions with some
-      2. 
- 
+         4. Respond to Assistance (Was "Offer")
+         5.  Timeline Interactions with Solicitations
 
+      2. Shareables
+       1. Create New Shareable
+       2. View Shareables
+       3. Search Shareables
+         4.  Timeline Interactions with Shareables
 
-      3. Create New Shar
-      4. View Offers
-      5. Search Offers
-      6. Respond to Request
-      7. 
-      8.  Timeline Interactions with Offer
-      9.  View Timeline
-      10. Communicate with Other User
+      3. Notificatins
+         1. View Notifications
+         2. Use them to navigate to other pages
+
+      4. Account Profile
+         1. Administer Account Profile
+
+      5.  Communicate with Other User
 
 
    4. Admin
@@ -48,9 +51,18 @@
       2. Delete Offer
       3. Delete User
    
-   4. Business Objects
-      1. Shareable (was "Offer Proposal")
-      2. Solicitation (was "Request")
+   5. Business Entities  -- BOs must be NOUNS "request" and "offer" are verbs as well as nouns
+      1. Shareable 
+      2. Solicitation 
+      3. Message
+      4. Assistance 
+
+
+
+
+=========
+# FROM OLD TECH SPEC.   IGNORE
+
     2.1.1.
         2.2. Collaboration Diagrams
             2.2.1. SHAREABLE: READ
