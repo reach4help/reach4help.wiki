@@ -31,9 +31,9 @@
          5.  Timeline Interactions with Solicitations
 
       2. Shareables
-       1. Create New Shareable
-       2. View Shareables
-       3. Search Shareables
+         1. Create New Shareable
+         2. View Shareables
+         3. Search Shareables
          4.  Timeline Interactions with Shareables
 
       3. Notificatins
