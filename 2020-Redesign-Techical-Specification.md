@@ -28,7 +28,7 @@
          2. View Solicitation
          3. Search Solitications
          4. Respond to Offer
-         5. 
+         5.  Timeline Interactions with some
       2. 
  
 
@@ -48,7 +48,9 @@
       2. Delete Offer
       3. Delete User
    
-   
+   4. Business Objects
+      1. Shareable (was "Offer Proposal")
+      2. Solicitation (was "Request")
     2.1.1.
         2.2. Collaboration Diagrams
             2.2.1. SHAREABLE: READ
