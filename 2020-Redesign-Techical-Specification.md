@@ -8,7 +8,7 @@
         1.2.2. Scope
         1.2.3. Acronyms and Abbreviations
         1.2.4. Summary
-2. [Use Case Diagram]()
+2. [Use Case Diagram](Use-Case-Diagram)
 3. [Use Cases and Collaboration Diagrams / Figma Flow]()
    1. Base User // Common Functionality
       1. View Shareables
@@ -27,16 +27,16 @@
    3. Authorized User
       1. Solicitations  (Was "Request")
          1. Create New Solicitation
-         2. View Solicitation
-         3. Search Solitications
+         2. View Solicitation with Personal Data
+         3. Search Solitications with Personal Data
          4. Respond to Assistance (Was "Offer")
-         5.  Timeline Interactions with Solicitations
+         5. Timeline Interactions with Solicitations
 
       2. Shareables
          1. Create New Shareable
          2. View Shareables
          3. Search Shareables
-         4.  Timeline Interactions with Shareables
+         4. Timeline Interactions with Shareables
 
       3. Notificatins
          1. View Notifications
@@ -53,11 +53,14 @@
       2. Delete Shareable
       3. Delete User
    
-   5. Business Entities  -- BOs must be NOUNS "request" and "offer" are verbs as well as nouns
-      1. Shareable 
-      2. Solicitation 
-      3. Message
-      4. Assistance 
+   5. Business Entity Models -- BOs must be NOUNS "request" and "offer" are verbs as well as nouns
+      1. [Shareable](Shareable) 
+      2. [Beneficiary](Beneficiary)
+         * This is actually not the right word.  We want a noun to describe the act of benefitting from a shared resource.  My mind is drawing a blank ...
+         * I think I also don't completely understand the relationship
+      3. [Message](Message)
+      4. [Assistance](Assistance) -- was "Offer"
+      5. [Solicitation](Solicitation) -- was "Request"
 
 
 
