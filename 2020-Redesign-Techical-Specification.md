@@ -60,14 +60,15 @@
     5. [Admin User Model](Admin-User-Model)
 
 5)  Entity Models -- Models must be NOUNS "request" and "offer" are verbs as well as nouns
-    1. [Shareable Model](Shareable-Model)
-    2. [Beneficiary Model](Beneficiary-Model)
+    1. [Type Mdel](Type-Model)
+    2. [Shareable Model](Shareable-Model)
+    3. [Beneficiary Model](Beneficiary-Model)
        - This is actually not the right word. We want a noun to describe the act of benefitting from a shared resource. My mind is drawing a blank ...
        - I think I also don't completely understand the relationship
-    3. [Message Model](Message-Model)
-    4. [Assistance Model](Assistance-Model) -- was "Offer"
-    5. [Solicitation Model](Solicitation-Model) -- was "Request"
-    6. [Timeline Model](Timeline-Model)
+    4. [Message Model](Message-Model)
+    5. [Assistance Model](Assistance-Model) -- was "Offer"
+    6. [Solicitation Model](Solicitation-Model) -- was "Request"
+    7. [Timeline Model](Timeline-Model)
 
 =========
 
