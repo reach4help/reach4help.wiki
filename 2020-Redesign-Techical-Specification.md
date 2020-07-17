@@ -55,13 +55,15 @@
       3. Delete User
    
    5. Business Entity Models -- BOs must be NOUNS "request" and "offer" are verbs as well as nouns
-      1. [Shareable](Shareable) 
-      2. [Beneficiary](Beneficiary)
+      1. [User Model](User-Model)
+      2. [Shareable Model](Shareable-Model) 
+      3. [Beneficiary Model](Beneficiary-Model)
          * This is actually not the right word.  We want a noun to describe the act of benefitting from a shared resource.  My mind is drawing a blank ...
          * I think I also don't completely understand the relationship
-      3. [Message](Message)
-      4. [Assistance](Assistance) -- was "Offer"
-      5. [Solicitation](Solicitation) -- was "Request"
+      4. [Message Model](Message-Model)
+      5. [Assistance Model](Assistance-Model) -- was "Offer"
+      6. [Solicitation Model](Solicitation-Model) -- was "Request"
+      7. [Timeline Model](Timeline-Model)
 
 
 
