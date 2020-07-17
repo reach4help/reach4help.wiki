@@ -54,7 +54,7 @@
       2. Delete Shareable
       3. Delete User
    
-   5. Business Entity Models -- BOs must be NOUNS "request" and "offer" are verbs as well as nouns
+   5. Entity Models -- Models must be NOUNS "request" and "offer" are verbs as well as nouns
       1. [User Model](User-Model)
       2. [Shareable Model](Shareable-Model) 
       3. [Beneficiary Model](Beneficiary-Model)
