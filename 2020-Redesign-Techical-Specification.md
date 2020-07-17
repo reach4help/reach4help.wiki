@@ -55,7 +55,7 @@
       3. Delete User
    
    5. Entity Models -- Models must be NOUNS "request" and "offer" are verbs as well as nouns
-      1. [User Model](models/User)
+      1. [User Model](models/user)
       2. [Shareable Model](Models/Shareable-Model) 
       3. [Beneficiary Model](Models/Beneficiary-Model)
          * This is actually not the right word.  We want a noun to describe the act of benefitting from a shared resource.  My mind is drawing a blank ...
