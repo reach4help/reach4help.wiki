@@ -11,41 +11,42 @@
 2. [Use Case Diagram](Use-Case-Diagram)
 3. [Use Cases and Collaboration Diagrams / Figma Flow]()
    1. Base User // Common Functionality
-      1. View Shareables
-      2. Search Shareables
-      3. View Solicitations
-      4. Search Solicitations
-      5. Data Visibility
-         1. Authorized User sees personal data.
-         2. Unauthorized User sees nothing  
+      1. View Public Shareables
+      2. Search Public Shareables
 
    2. Unauthorized User
-      1. Authenticate
-      2. Login
-      3. Register
+      1. Login
+      2. Register
+      3. View Private Solicitations with no Private Data
+      4. Search Private Solicitations with no Private Data
    
    3. Authorized User
       1. Solicitations  (Was "Request")
          1. Create New Solicitation
-         2. View Solicitation with Personal Data
-         3. Search Solitications with Personal Data
-         4. Respond to Assistance (Was "Offer")
-         5. Timeline Interactions with Solicitations
+         2. View Private Solicitations with no Private Data
+         3. Search Private Solicitations with no Private Data
 
       2. Shareables
          1. Create New Shareable
-         2. View Shareables
-         3. Search Shareables
-         4. Timeline Interactions with Shareables
+         2. Timeline Interactions with Shareables
 
-      3. Notificatins
+
+      3.  Timeline
+          1.  Interact with Solicitation Timeline
+          2.  Interact with Shareables Timeline 
+
+      4.   Communicate with Other User
+          3.  Send and Receive Messages
+          4.  Respond to Solicitation
+          5.  Respond to Shareable Privately
+
+      5. Notifications
          1. View Notifications
-         2. Use them to navigate to other pages
+         2. Use navigation (eg. Navigation)
 
-      4. Account Profile
-         1. Administer Account Profile
+      6.  Account Profile
+          1.  Administer Account Profile
 
-      5.  Communicate with Other User
 
 
    4. Admin
