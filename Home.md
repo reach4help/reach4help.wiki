@@ -2,6 +2,10 @@
 
 Thank you for your interest in helping out with our project! This wiki will detail the steps you need to take to onboard to the project.
 
+## Tech Spec (quick link for dev team)
+[2020 Technical Specification](2020-Redesign-Techical-Specification)
+
+
 ## Onboading Steps
 - [ ] 1. Read through [Current Key Projects](#current-key-projects)
 - [ ] 2. Join our [Slack](https://reach4help.slack.com/join/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg#/) Channel (Our primary communication channel)
@@ -76,12 +80,12 @@ Our interactive map serves as a central repository for the global mutual-aid mov
 ## Meeting Cadence
 There are currently a number of recurring meetings to keep the project moving forward. We are using Google Meet at the moment to facilitate these meetings.
 
-| Meeting          | Time               | Description | Meeting/Notes Link|
-| ----------------- |---------------------- |------|---|
-| Leads Meeting       | 4pm UTC, Every Weekday| For the leads team only |
-| Technical Stand-Up       | 5pm UTC, Every Weekday| For everyone who's actively working on ux, design & development. The goal of the meeting is to quickly summarize the tasks everyone is working on, any blockers, and anything else that everyone needs to be aware of. This meeting is open to all contributors | [Meeting link](https://meet.google.com/ndg-rqcg-hxd)
-| Marketing Meeting       | 4pm UTC, Every Tuesday| For the marketing team | [Meeting link](https://meet.google.com/vrv-yfbx-mzy) [Meeting Notes](https://drive.google.com/corp/drive/folders/1uPueiPHzIpypdD4hYTNpyBMoY1A0YyB3)
-| Outreach/PR Meeting       | 4pm UTC, Every Tuesday/Thursday| For the outreach team | [Meeting link](https://meet.google.com/vrv-yfbx-mzy) [Meeting Notes](https://drive.google.com/corp/drive/folders/1uPueiPHzIpypdD4hYTNpyBMoY1A0YyB3)
+| Meeting             | Time                            | Description                                                                                                                                                                                                                                                     | Meeting/Notes Link                                                                                                                                  |
+| ------------------- | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Leads Meeting       | 4pm UTC, Every Weekday          | For the leads team only                                                                                                                                                                                                                                         |
+| Technical Stand-Up  | 5pm UTC, Every Weekday          | For everyone who's actively working on ux, design & development. The goal of the meeting is to quickly summarize the tasks everyone is working on, any blockers, and anything else that everyone needs to be aware of. This meeting is open to all contributors | [Meeting link](https://meet.google.com/ndg-rqcg-hxd)                                                                                                |
+| Marketing Meeting   | 4pm UTC, Every Tuesday          | For the marketing team                                                                                                                                                                                                                                          | [Meeting link](https://meet.google.com/vrv-yfbx-mzy) [Meeting Notes](https://drive.google.com/corp/drive/folders/1uPueiPHzIpypdD4hYTNpyBMoY1A0YyB3) |
+| Outreach/PR Meeting | 4pm UTC, Every Tuesday/Thursday | For the outreach team                                                                                                                                                                                                                                           | [Meeting link](https://meet.google.com/vrv-yfbx-mzy) [Meeting Notes](https://drive.google.com/corp/drive/folders/1uPueiPHzIpypdD4hYTNpyBMoY1A0YyB3) |
 
 
 ## Important Resources

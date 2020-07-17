@@ -8,7 +8,7 @@
         1.2.2. Scope
         1.2.3. Acronyms and Abbreviations
         1.2.4. Summary
-2. [Use Case Diagram](Use-Case-Diagram)
+2. [Use Case Diagram](UseCases/Use-Case-Diagram)
 3. [Use Cases and Collaboration Diagrams / Figma Flow]()
    1. Base User // Common Functionality
       1. View Public Shareables
@@ -55,15 +55,15 @@
       3. Delete User
    
    5. Entity Models -- Models must be NOUNS "request" and "offer" are verbs as well as nouns
-      1. [User Model](User-Model)
-      2. [Shareable Model](Shareable-Model) 
-      3. [Beneficiary Model](Beneficiary-Model)
+      1. [User Model](Models/User-Model)
+      2. [Shareable Model](Models/Shareable-Model) 
+      3. [Beneficiary Model](Models/Beneficiary-Model)
          * This is actually not the right word.  We want a noun to describe the act of benefitting from a shared resource.  My mind is drawing a blank ...
          * I think I also don't completely understand the relationship
-      4. [Message Model](Message-Model)
-      5. [Assistance Model](Assistance-Model) -- was "Offer"
-      6. [Solicitation Model](Solicitation-Model) -- was "Request"
-      7. [Timeline Model](Timeline-Model)
+      4. [Message Model](Models/Message-Model)
+      5. [Assistance Model](Models/Assistance-Model) -- was "Offer"
+      6. [Solicitation Model](Models/Solicitation-Model) -- was "Request"
+      7. [Timeline Model](Models/Timeline-Model)
 
 
 
