@@ -8,7 +8,7 @@
         1.2.2. Scope
         1.2.3. Acronyms and Abbreviations
         1.2.4. Summary
-2. [Use Case Diagram](UseCases/Use-Case-Diagram)
+2. [Use Case Diagram]('UseCases/Use-Case-Diagram')
 3. [Use Cases and Collaboration Diagrams / Figma Flow]()
    1. Base User // Common Functionality
       1. View Public Shareables
