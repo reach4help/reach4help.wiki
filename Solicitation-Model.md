@@ -30,7 +30,6 @@ export interface IRequest extends firebase.firestore.DocumentData {
 ```
 
 
-## Relationships with Other Models
 ```tsx
 export interface IPrivilegedRequestInformation
   extends firebase.firestore.DocumentData {
@@ -63,5 +62,7 @@ export interface IRequestWithOffersAndTimeline extends IRequest {
 }
 ```
 
+
+## Relationships with Other Models
 
 ## Entity Diagram

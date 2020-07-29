@@ -53,22 +53,22 @@
        3.  Delete User
 
 4)  User Models
-    1. [Base User Model](Models/Base-User-Model.md)
-    2. [Unauthorized User Model](Models/Unauthorized-User-Model.md)
-    3. [Authorized User Model](Models/Authorized-User-Model.md)
-    4. [Group User Model](Models/Group-User-Model.md)
-    5. [Admin User Model](Models/Admin-User-Model.md)
+    1. [Base User Model](Base-User-Model)
+    2. [Unauthorized User Model](Unauthorized-User-Model)
+    3. [Authorized User Model](Authorized-User-Model)
+    4. [Group User Model](Group-User-Model)
+    5. [Admin User Model](Admin-User-Model)
 
 5)  Entity Models -- Models must be NOUNS "request" and "offer" are verbs as well as nouns
-    1. [Type Model](Models/Type-Model.md)
-    2. [Shareable Model](Models/Shareable-Model.md)
-    3. [Beneficiary Model](Models/Beneficiary-Model.md)
+    1. [Type Model](Type-Model)
+    2. [Shareable Model](Shareable-Model)
+    3. [Beneficiary Model](Beneficiary-Model)
        - This is actually not the right word. We want a noun to describe the act of benefitting from a shared resource. My mind is drawing a blank ...
        - I think I also don't completely understand the relationship
-    4. [Message Model](Models/Message-Model.md)
-    5. [Assistance Model](Models/Assistance-Model.md) -- was "Offer"
-    6. [Solicitation Model](Models/Solicitation-Model.md) -- was "Request"
-    7. [Timeline Model](Models/Timeline-Model.md)
+    4. [Message Model](Message-Model)
+    5. [Assistance Model](Assistance-Model) -- was "Offer"
+    6. [Solicitation Model](Solicitation-Model) -- was "Request"
+    7. [Timeline Model](Timeline-Model)
 
 =========
 
