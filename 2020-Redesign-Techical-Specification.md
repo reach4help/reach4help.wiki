@@ -14,45 +14,49 @@
 ## Use Cases and Collaboration Diagrams / Figma Flow
 
 1. Base User // Common Functionality
-   1. [](View Public Shareables
-   2. Search Public Shareables
+
+   1. [View Public Shareables](UseCases/View-Public-Shareables)
+   2. [Search Public Shareables](Search-Public-Shareables)
 
 2. Unauthorized User
-   1. Login
-   2. Register
-   3. View Private Solicitations WITHOUT Private Data
-   4. Search Private Solicitations WITHOUT no Private Data
+
+   1. [Login](Login)
+   2. [Register](Register)
+   3. [View Private Solicitations WITHOUT Private Data](View-Solicitation-No-Data)
+   4. [Search Private Solicitations WITHOUT Private Data](Search-Solicitation-No-Data)
 
 3. Authorized User
    1. Solicitations (Was "Request")
-      1. Create New Solicitation
-      2. View Private Solicitations WITH Private Data
-      3. Search Private Solicitations WITH Private Data
+      1. [Create New Solicitation](Create-New-Solicitation)
+      2. [View Private Solicitations WITH Private Data](View-Solicitation-Yes-Data)
+      3. [Search Private Solicitations WITH Private Data](Search-Solicitation-Yes-Data)
+      4. [Timeline Interactions with Shareables](Timeline-Interactions-Shareable)
    2. Shareables
-      1. Create New Shareable
-      2. Timeline Interactions with Shareables
-   3.  Timeline
-       1.  Interact with Solicitation Timeline
-       2.  Interact with Shareables Timeline
-   4.  Communicate with Other User
-       1.  Send and Receive Messages
-       2.  Respond to Solicitation
-       3.  Respond to Shareable Privately
-   5.  Notifications
-       1. View Notifications
-       2. Use Notifications (eg. Navigation)
-   6.  Account Profile
-       1.  Administer Account Profile
-   7.  Organization User
-       1.  Create Shareable
-       2.  Edit Profile
-       3.  Communicate With Other User
-   8.  Admin
-       1.  Delete Solicitation
-       2.  Delete Shareable
-       3.  Delete User
+      1. [Create New Shareable](Create-New-Shareable)
+      2. [Timeline Interactions with Shareables](Timeline-Interactions-Shareable)
+   3. Timeline
+      1. [Interact with Solicitation Timeline](Timeline-Interactions-Solicitation)
+      2. [Interact with Shareables Timeline](Timeline-Interactions-Shareable)
+   4. Communicate with Other User
+      1. [Send and Receive Messages](Send-and-Receive-Messages)
+      2. [Respond to Solicitation](Respond-to-Solicitation)
+      3. [Respond to Shareable Privately](Respond-to-Shareable-Privately)
+   5. Notifications
+      1. [View Notifications](View-Notifications)
+      2. [Use Notifications -- eg. Navigation](Use-Notifications)
+   6. Account Profile
+      1. [Administer Account Profile](Administer-Profile)
+   7. Organization User
+      1. [Create Shareable](Create-Shareable)
+      2. [Edit Profile](Edit-Profile)
+      3. [Communicate With Other User](Communicate-With-Other-User)
+   8. Admin
+      1. [Delete Solicitation](Delete-Solicitation)
+      2. [Delete Shareable](Delete-Shareable)
+      3. [Delete User](Delete-User)
 
 4)  User Models
+
     1. [Base User Model](Base-User-Model)
     2. [Unauthorized User Model](Unauthorized-User-Model)
     3. [Authorized User Model](Authorized-User-Model)
