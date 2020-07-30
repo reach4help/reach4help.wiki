@@ -1,6 +1,5 @@
 # 2020 Redesign Techical Specification
-[foo la la](UseCases/foo.md)
-[moo loo loo](UseCases/moo.md)
+
 ## Table of Contents
 
 1. [Introduction](Introduction)
@@ -10,23 +9,24 @@
    1.2.2. Scope
    1.2.3. Acronyms and Abbreviations
    1.2.4. Summary
-2. [Use Case Diagram](Use-Case-Diagram)
+2. [Use Case Diagram](USECASES-Use-Case-Diagram)
 
 ## Use Cases and Collaboration Diagrams / Figma Flow
 
-1. Base User // Common Functionality
+1. [Use Case Summaries](USECASES-Use-Case-Summaries)
+2. Base User // Common Functionality
 
-   1. [View Public Shareables](UseCases/View-Public-Shareables)
+   1. [View Public Shareables](View-Public-Shareables)
    2. [Search Public Shareables](Search-Public-Shareables)
 
-2. Unauthorized User
+3. Unauthorized User
 
    1. [Login](Login)
    2. [Register](Register)
    3. [View Private Solicitations WITHOUT Private Data](View-Solicitation-No-Data)
    4. [Search Private Solicitations WITHOUT Private Data](Search-Solicitation-No-Data)
 
-3. Authorized User
+4. Authorized User
    1. Solicitations (Was "Request")
       1. [Create New Solicitation](Create-New-Solicitation)
       2. [View Private Solicitations WITH Private Data](View-Solicitation-Yes-Data)
@@ -56,24 +56,24 @@
       2. [Delete Shareable](Delete-Shareable)
       3. [Delete User](Delete-User)
 
-4)  User Models
+5)  User Models
 
-    1. [Base User Model](Base-User-Model)
-    2. [Unauthorized User Model](Unauthorized-User-Model)
-    3. [Authorized User Model](Authorized-User-Model)
-    4. [Group User Model](Group-User-Model)
-    5. [Admin User Model](Admin-User-Model)
+    1. [Base User Model](MODELS-Base-User-Model)
+    2. [Unauthorized User Model](MODELS-Unauthorized-User-Model)
+    3. [Authorized User Model](MODELS-Authorized-User-Model)
+    4. [Group User Model](MODELS-Group-User-Model)
+    5. [Admin User Model](MODELS-Admin-User-Model)
 
-5)  Entity Models -- Models must be NOUNS "request" and "offer" are verbs as well as nouns
-    1. [Type Model](Type-Model)
-    2. [Shareable Model](Shareable-Model)
-    3. [Beneficiary Model](Beneficiary-Model)
+6)  Entity Models -- Models must be NOUNS "request" and "offer" are verbs as well as nouns
+    1. [Type Model](MODELS-Type-Model)
+    2. [Shareable Model](MODELS-Shareable-Model)
+    3. [Beneficiary Model](MODELS-Beneficiary-Model)
        - This is actually not the right word. We want a noun to describe the act of benefitting from a shared resource. My mind is drawing a blank ...
        - I think I also don't completely understand the relationship
-    4. [Message Model](Message-Model)
-    5. [Assistance Model](Assistance-Model) -- was "Offer"
-    6. [Solicitation Model](Solicitation-Model) -- was "Request"
-    7. [Timeline Model](Timeline-Model)
+    4. [Message Model](MODELS-Message-Model)
+    5. [Assistance Model](MODELS-Assistance-Model) -- was "Offer"
+    6. [Solicitation Model](MODELS-Solicitation-Model) -- was "Request"
+    7. [Timeline Model](MODELS-Timeline-Model)
 
 =========
 
