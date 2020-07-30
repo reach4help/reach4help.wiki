@@ -1,5 +1,5 @@
 # 2020 Redesign Techical Specification
-[foo la la](UseCases/foo)
+[foo la la](UseCases/foo.md)
 ## Table of Contents
 
 1. [Introduction](Introduction)
