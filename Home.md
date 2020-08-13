@@ -3,12 +3,12 @@
 Thank you for your interest in helping out with our project! This wiki will detail the steps you need to take to onboard to the project.
 
 ## Onboarding Steps
-- [ ] 1. Check if there is any [issue](https://github.com/reach4help/reach4help/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) that you want to have assigned to you.
+- [ ] 1. Check if there is any [issue](https://github.com/reach4help/reach4help/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) that you want to have assigned to you. And comment on it so we can do it.
 - [ ] 2. Join our [Slack](http://bit.ly/reach4help-slack) (our primary communication channel)
 - [ ] 3. Fill out our [onboarding form](https://airtable.com/shr9WK5lm36pE3ESr) to help us align your skills to our needs (and keep track of all the volunteers).
 - [ ] 4. Read through the [Teams](#teams) Section and decide which team(s) you would like to join. Then follow the next couple steps to get access to the teams
   - [ ] 4.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams](#teams) Section)
-  - [ ] 4.2 Request Access - Go ahead and comment the issue you want to start working, then we can assign you!
+  - [ ] 4.2 Request Access - If you haven't done it in step 1, go ahead and comment the issue you want to start working, then we can assign you!
 - [ ] 5. You're all set! For more information, please check out the [Important Resources](#important-resources) Section. 
 
 If you have trouble joining Slack or not sure who to reach out to, feel free to reach out to [@puzzledbytheweb](https://github.com/puzzledbytheweb) via [Slack](https://join.slack.com/t/reach4help/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg) (**Pedro[Lead]** there) or pedro@reach4help.org
