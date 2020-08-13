@@ -3,7 +3,7 @@
 Thank you for your interest in helping out with our project! This wiki will detail the steps you need to take to onboard to the project.
 
 ## Onboarding Steps
-- [ ] 1. Check if there is any [issue](https://github.com/reach4help/reach4help/issues) that you want to have assigned to you.
+- [ ] 1. Check if there is any [issue](https://github.com/reach4help/reach4help/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) that you want to have assigned to you.
 - [ ] 2. Join our [Slack](http://bit.ly/reach4help-slack) (our primary communication channel)
 - [ ] 3. Fill out our [onboarding form](https://airtable.com/shr9WK5lm36pE3ESr) to help us align your skills to our needs (and keep track of all the volunteers).
 - [ ] 4. Read through the [Teams](#teams) Section and decide which team(s) you would like to join. Then follow the next couple steps to get access to the teams
