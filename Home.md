@@ -20,9 +20,9 @@ This is our main app, connecting volunteer organizations and 150+ volunteers in 
 Our interactive map serves as a central repository for the global mutual-aid movement that’s arisen in the face of this crisis. We want to showcase your group as an essential community resource. People living elsewhere can also use this tool to locate aid for their loved ones who may live in your community.
 
 ## Teams
-* **Overall Leadership (`@Shayan Chowdhury`, `@Pedro Filipe`)**
+* **Overall Leadership (`@Shayan[Lead]`, `@Pedro[Lead]`)**
 
-* **Development (`#team-front-end`: `@Joseph Ashwin Kottapurath`, `@Dan Sabin`)**
+* **Development (`#team-development`: `@Joseph Ashwin Kottapurath`, `@Dan[Lead]`)**
 
 * **Design (UI / UX) (`#team-design`: `@Rita Serra`, `@Cinthya Jauregui`)**
   
