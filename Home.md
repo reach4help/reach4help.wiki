@@ -39,9 +39,5 @@ Our interactive map serves as a central repository for the global mutual-aid mov
 ## Important Resources
 [Reach4Help Map Data Entry Guide](https://docs.google.com/document/d/1GeMjcN0J-zCwVpve-m56VGBaM0GYfx32Jj_oxgiMJ7g/edit) for populating new organizations data into the [Mutual Aid Map](https://map.reach4help.org/?map=40.50557780927837%2C-89.87343211855669%2C3)
 
-[Onboarding Guide](https://docs.google.com/document/d/1VheuH9dvIeJOURAbInTjp23ed06Ou94tUHQKNp01DNk/edit#) for Outreach/PR Team
-
-[Meeting Notes Google Drive folder](https://drive.google.com/drive/u/1/folders/18Vg4e-OCuE9_bejf8kmhzc6dySC4T6KK) (Publicly Accessible)
-
 [Reach4Help Official Website](https://reach4help.org/)
 
