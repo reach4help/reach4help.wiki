@@ -1,4 +1,4 @@
-# Solicitation Model
+# Request Model
 *  This used to be called "Request" but name was changed because "Request" isn't unambiguous noun.
 
 * This is very broken.  Why is the definition spread among so many interfaces?

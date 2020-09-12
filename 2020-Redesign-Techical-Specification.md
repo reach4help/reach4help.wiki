@@ -16,44 +16,44 @@
 1. [Use Case Summaries](USECASES-Use-Case-Summaries)
 2. Base User // Common Functionality
 
-   1. [View Public Shareables](View-Public-Shareables)
-   2. [Search Public Shareables](Search-Public-Shareables)
+   1. [View Public Posts](View-Public-Posts)
+   2. [Search Public Posts](Search-Public-Posts)
 
 3. Unauthorized User
 
    1. [Login](Login)
    2. [Register](Register)
-   3. [View Private Solicitations WITHOUT Private Data](View-Solicitation-No-Data)
-   4. [Search Private Solicitations WITHOUT Private Data](Search-Solicitation-No-Data)
+   3. [View Private Requests WITHOUT Private Data](View-Request-No-Data)
+   4. [Search Private Requests WITHOUT Private Data](Search-Request-No-Data)
 
 4. Authorized User
-   1. Solicitations (Was "Request")
-      1. [Create New Solicitation](Create-New-Solicitation)
-      2. [View Private Solicitations WITH Private Data](View-Solicitation-Yes-Data)
-      3. [Search Private Solicitations WITH Private Data](Search-Solicitation-Yes-Data)
-      4. [Timeline Interactions with Shareables](Timeline-Interactions-Shareable)
-   2. Shareables
-      1. [Create New Shareable](Create-New-Shareable)
-      2. [Timeline Interactions with Shareables](Timeline-Interactions-Shareable)
+   1. Requests (Was "Request")
+      1. [Create New Request](Create-New-Request)
+      2. [View Private Requests WITH Private Data](View-Request-Yes-Data)
+      3. [Search Private Requests WITH Private Data](Search-Request-Yes-Data)
+      4. [Timeline Interactions with Posts](Timeline-Interactions-Post)
+   2. Posts
+      1. [Create New Post](Create-New-Post)
+      2. [Timeline Interactions with Posts](Timeline-Interactions-Post)
    3. Timeline
-      1. [Interact with Solicitation Timeline](Timeline-Interactions-Solicitation)
-      2. [Interact with Shareables Timeline](Timeline-Interactions-Shareable)
+      1. [Interact with Request Timeline](Timeline-Interactions-Request)
+      2. [Interact with Posts Timeline](Timeline-Interactions-Post)
    4. Communicate with Other User
       1. [Send and Receive Messages](Send-and-Receive-Messages)
-      2. [Respond to Solicitation](Respond-to-Solicitation)
-      3. [Respond to Shareable Privately](Respond-to-Shareable-Privately)
+      2. [Respond to Request](Respond-to-Request)
+      3. [Respond to Post Privately](Respond-to-Post-Privately)
    5. Notifications
       1. [View Notifications](View-Notifications)
       2. [Use Notifications -- eg. Navigation](Use-Notifications)
    6. Account Profile
       1. [Administer Account Profile](Administer-Profile)
    7. Organization User
-      1. [Create Shareable](Create-Shareable)
+      1. [Create Post](Create-Post)
       2. [Edit Profile](Edit-Profile)
       3. [Communicate With Other User](Communicate-With-Other-User)
    8. Admin
-      1. [Delete Solicitation](Delete-Solicitation)
-      2. [Delete Shareable](Delete-Shareable)
+      1. [Delete Request](Delete-Request)
+      2. [Delete Post](Delete-Post)
       3. [Delete User](Delete-User)
 
 5)  User Models
@@ -66,13 +66,15 @@
 
 6)  Entity Models -- Models must be NOUNS "request" and "offer" are verbs as well as nouns
     1. [Type Model](MODELS-Type-Model)
-    2. [Shareable Model](MODELS-Shareable-Model)
-    3. [Beneficiary Model](MODELS-Beneficiary-Model)
-       - This is actually not the right word. We want a noun to describe the act of benefitting from a shared resource. My mind is drawing a blank ...
-       - I think I also don't completely understand the relationship
-    4. [Message Model](MODELS-Message-Model)
-    5. [Assistance Model](MODELS-Assistance-Model) -- was "Offer"
-    6. [Solicitation Model](MODELS-Solicitation-Model) -- was "Request"
+    
+    2. [Post Model](MODELS-Post-Model)
+    3. [Response Model](MODELS-Response-Model)
+    
+    4. [Offer Model](MODELS-Offer-Model) 
+    5. [Request Model](MODELS-Request-Model) 
+    
+    6.  [Message Model](MODELS-Message-Model)
+    
     7. [Timeline Model](MODELS-Timeline-Model)
 
 =========
@@ -81,9 +83,9 @@
 
     2.1.1.
         2.2. Collaboration Diagrams
-            2.2.1. SHAREABLE: READ
-                2.2.1.1. ViewShareable
-                2.2.1.2. SearchShareables
+            2.2.1. Post: READ
+                2.2.1.1. ViewPost
+                2.2.1.2. SearchPosts
             2.2.2. ACCOUNT CONTROL: EXTERNAL
                 2.2.2.1. Login
                 2.2.2.2. Register
@@ -95,13 +97,13 @@
     2.2.3.4. ChangePassword
     2.2.3.5. Logout
     2.2.3.6. DeleteAccount
-            2.2.4. SHAREABLE: CREATE, UPDATE, DELETE
-    2.2.4.1 AddShareable
-    2.2.4.2. EditShareable
-    2.2.4.3. DeleteShareable
-            2.2.5. SHAREABLE: ANNOTATE
-                2.2.5.1. RateShareable
-                2.2.5.2. CommentOnShareable
+            2.2.4. Post: CREATE, UPDATE, DELETE
+    2.2.4.1 AddPost
+    2.2.4.2. EditPost
+    2.2.4.3. DeletePost
+            2.2.5. Post: ANNOTATE
+                2.2.5.1. RatePost
+                2.2.5.2. CommentOnPost
                 2.2.5.3. DeleteComment
             2.2.6. COMMUNICATIONS
                 2.2.6.1. SendMessage
@@ -114,32 +116,32 @@
             3.1.2. User Definition
             3.1.3. Guttersnipe Definition
             3.1.4. Caretaker Definition
-        3.2. Shareable and Parts
-            3.2.1. Shareable and Parts
-            3.2.2. Shareable Definition
+        3.2. Post and Parts
+            3.2.1. Post and Parts
+            3.2.2. Post Definition
             3.2.3. Time Definition,
             3.2.4. Thing Defintition
         3.3. 3.3.ER Class Diagram
     2. Screenshots from 0.2 release and Future Wireframes
         4.1. Front Page
-        4.2. Create Shareable Wizard
-            4.2.1. CreateShareable: Start
-            4.2.2. CreateShareable: Instructions
-            4.2.3. CreateShareable: Describe
-            4.2.4. CreateShareable: Classify (I)
-            4.2.5. CreateShareable: Classify(2)
-            4.2.6. CreateShareable: Map
-            4.2.7. CreateShareable: Schedule (1)
-            4.2.8. CreateShareable: Schedule (2)
-            4.2.9. CreateShareable: Schedule (3)
-        4.3. SearchShareable
-            4.3.1. SearchShareable:	ResultList
-            4.3.2. SearchShareable:	ResultCalendar
-            4.3.3. SearchShareable:	ResultMap
-            4.3.4. SearchShareable:	SearchByCategory
-            4.3.5. SearchShareable:	SearchByTag
+        4.2. Create Post Wizard
+            4.2.1. CreatePost: Start
+            4.2.2. CreatePost: Instructions
+            4.2.3. CreatePost: Describe
+            4.2.4. CreatePost: Classify (I)
+            4.2.5. CreatePost: Classify(2)
+            4.2.6. CreatePost: Map
+            4.2.7. CreatePost: Schedule (1)
+            4.2.8. CreatePost: Schedule (2)
+            4.2.9. CreatePost: Schedule (3)
+        4.3. SearchPost
+            4.3.1. SearchPost:	ResultList
+            4.3.2. SearchPost:	ResultCalendar
+            4.3.3. SearchPost:	ResultMap
+            4.3.4. SearchPost:	SearchByCategory
+            4.3.5. SearchPost:	SearchByTag
             4.3.6. SearchSharable: SearchByLocation
-            4.3.7. SearchShareable: SearchByTime
+            4.3.7. SearchPost: SearchByTime
         4.4. Authentication
             4.4.1. SignIn
             4.4.2. SignUp
