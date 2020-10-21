@@ -9,7 +9,7 @@ Thank you for your interest in helping out with our project! This wiki will deta
 - [ ] 4. Read through the [Teams](#teams) Section and decide which team(s) you would like to join. Then follow the next couple steps to get access to the teams
   - [ ] 4.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams](#teams) Section)
   - [ ] 4.2 Request Access - If you haven't done it in step 1, go ahead and comment the issue you want to start working, then we can assign you!
-- [ ] 5. If you are joining as a programmer, read [instructions for contributing](../CONTRIBUTING.md).
+- [ ] 5. If you are joining as a programmer, read [instructions for contributing](../blobs/development/CONTRIBUTING.md).
 - [ ] 6. You're all set! For more information, please check out the [Important Resources](#important-resources) Section. 
 
 If you have trouble joining Slack or not sure who to reach out to, feel free to reach out to [@puzzledbytheweb](https://github.com/puzzledbytheweb) via [Slack](https://join.slack.com/t/reach4help/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg) (**Pedro[Lead]** there) or pedro@reach4help.org
