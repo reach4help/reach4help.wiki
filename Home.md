@@ -10,7 +10,9 @@ Thank you for your interest in helping out with our project! This wiki will deta
   - [ ] 4.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams](#teams) Section)
   - [ ] 4.2 Request Access - If you haven't done it in step 1, go ahead and comment the issue you want to start working, then we can assign you!
 - [ ] 5. If you are joining as a programmer, read [instructions for contributing](../blob/development/CONTRIBUTING.md).
-- [ ] 6. You're all set! For more information, please check out the [Important Resources](#important-resources) Section. 
+- [ ] 6. Request access to github (developer), JIRA, and Google drive
+
+- [ ] 7. You're all set! For more information, please check out the [Important Resources](#important-resources) Section. 
 
 If you have trouble joining Slack or not sure who to reach out to, feel free to reach out to [@puzzledbytheweb](https://github.com/puzzledbytheweb) via [Slack](https://join.slack.com/t/reach4help/shared_invite/zt-dfw74tza-3kB82faJgZMZObQ_x~gadg) (**Pedro[Lead]** there) or pedro@reach4help.org
 
@@ -41,4 +43,6 @@ Our interactive map serves as a central repository for the global mutual-aid mov
 [Reach4Help Map Data Entry Guide](https://docs.google.com/document/d/1GeMjcN0J-zCwVpve-m56VGBaM0GYfx32Jj_oxgiMJ7g/edit) for populating new organizations data into the [Mutual Aid Map](https://map.reach4help.org/?map=40.50557780927837%2C-89.87343211855669%2C3)
 
 [Reach4Help Official Website](https://reach4help.org/)
+
+[Figma]
 
