@@ -9,9 +9,8 @@ Thank you for your interest in helping out with our project! This wiki will deta
 - [ ] 4. Read through the [Teams](#teams) Section and decide which team(s) you would like to join. Then follow these steps to get access to the teams
   - [ ] 4.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams](#teams) Section)
   - [ ] 4.2 Request to be assigned an issue - If you haven't done it in step 1, go ahead and comment the issue you want to start working, then we can assign you!
-  - [ ] 4.3 Request your team lead (or Ethan) to add you to JIRA and Google drive
-  - [ ] 4.4 Request your team lead to add you to team meetings
-  - [ ] 4.5 If you are a developer, request access to github from your team lead
+  - [ ] 4.3 Request any contact listed in [Teams](#teams) to be added to JIRA, Google drive, github (for developers), and team meetings
+  - [ ] 4.4 If you are a developer, feel free to schedule time with `@Ethan Strominger` using https://calend.ly/ethanstrominger/codewithme for an orientation and/or pair programming.
 - [ ] 5. If you are joining as a developer, read [instructions for contributing](../blob/development/CONTRIBUTING.md).
 - [ ] 6. You're all set! For more information, please check out the [Important Resources](#important-resources) Section. 
 
@@ -26,7 +25,7 @@ Our interactive map serves as a central repository for the global mutual-aid mov
 ## Teams
 * **Overall Leadership (`@Shayan[Lead]`, `@Pedro[Lead]`)**
 
-* **Development (`#team-development`: `@Joseph Ashwin Kottapurath`, `@Dan[Lead]`)**
+* **Development (`#team-development`: `@Joseph Ashwin Kottapurath[Lead]`, `@Dan[Lead]`, `@Ethan Strominger`)**
 
 * **Design (UI / UX) (`#team-design`: `@Rita Serra`, `@Cinthya Jauregui`)**
   
