@@ -22,10 +22,13 @@ We have also implemented Utilities that aid in the development process.
  * payload: used for passing variables needed to process the request.  For create or update, it would be the  new values, for get it would be any query parameters, and for delete, it would the ID.  For observeGetMyRequests, parameters in payload are user, status, and lat/lng (lat/lng not used in getMyRequests)
 2. ducks/<logical entity>/actions.tsx calls function that executes an async function to retrieve data.  The return result is not processed as part of the async function thread.  See step that explains 
    - Current Example: ducks/MyRequests/actions.tsx/observeGetMyRequests => ducks/MyRequests/functions.tsx/getMyRequest => ducks/posts/functions.tsx/getPosts( {is_response: true, is_request: true})
-   - Target Example: ducks/AllRequests/actions.tsx/observeGetMyRequests => services/posts.tsx/getRequests( {is_response: true, is_request: true})
+   - Target Example: ducks/AllRequests/actions.tsx/observeGetMyRequests => services/posts.tsx/getRequests( {is_response: true, is_request: true}) for requests and offers, ducks/<entity>/functions.tsx/<function> for other entities.
    - Target Pattern: <module>/useEffect => ducks/<logical entity>/actions.tsx/observe<[action][UI entity]> 
  * dispatch: this will always be set to useDispatch() which comes from redux
  * payload: used for passing variables needed to process the request.  For create or update, it would be the  
+3. getPosts
+4. reducer
+5. useEffect
 
  -- more material to follow --
 
