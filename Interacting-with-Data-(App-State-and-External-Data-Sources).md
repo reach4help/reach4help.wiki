@@ -13,6 +13,22 @@ These different parts are discussed in detail below.
 We have implemented middlewares to three together for a more declarative approach to creating actions and reducers.
 We have also implemented Utilities that aid in the development process.
 
+## Overview
+1. Container calls function in ducks/<logical entity>/actions.tsx
+   - Current Example: MyRequestsContainer/useEffect => ducks/MyRequests/actions.tsx/observeGetMyRequests
+   - Target Example: MyRequestsContainer/useEffect => ducks/AllRequests/actions.tsx/observeGetMyRequests
+   - Target Pattern: <module>/useEffect => ducks/<logical entity>/actions.tsx/observe<[action][UI entity]> 
+ * dispatch: this will always be set to useDispatch() which comes from redux
+ * payload: used for passing variables needed to process the request.  For create or update, it would be the  new values, for get it would be any query parameters, and for delete, it would the ID.  For observeGetMyRequests, parameters in payload are user, status, and lat/lng (lat/lng not used in getMyRequests)
+2. ducks/<logical entity>/actions.tsx calls function that executes an async function to retrieve data.  The return result is not processed as part of the async function thread.  See step that explains 
+   - Current Example: ducks/MyRequests/actions.tsx/observeGetMyRequests => ducks/MyRequests/functions.tsx/getMyRequest => ducks/posts/functions.tsx/getPosts( {is_response: true, is_request: true})
+   - Target Example: ducks/AllRequests/actions.tsx/observeGetMyRequests => services/posts.tsx/getRequests( {is_response: true, is_request: true})
+   - Target Pattern: <module>/useEffect => ducks/<logical entity>/actions.tsx/observe<[action][UI entity]> 
+ * dispatch: this will always be set to useDispatch() which comes from redux
+ * payload: used for passing variables needed to process the request.  For create or update, it would be the  
+
+ -- more material to follow --
+
 ## Types
 We define `Types` as the name of the Action.
 Each Type would have a set of states associated with it.
