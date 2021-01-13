@@ -14,7 +14,7 @@ We have implemented middlewares to three together for a more declarative approac
 We have also implemented Utilities that aid in the development process.
 
 ## Overview
-1. Container calls function in ducks/<logical entity>/actions.tsx
+1. Container calls function in ducks/[logical entity]/actions.tsx
    - Current Example: MyRequestsContainer/useEffect => ducks/MyRequests/actions.tsx/observeGetMyRequests
    - Target Example: MyRequestsContainer/useEffect => ducks/AllRequests/actions.tsx/observeGetMyRequests
    - Target Pattern: <module>/useEffect => ducks/<logical entity>/actions.tsx/observe<[action][UI entity]> 
