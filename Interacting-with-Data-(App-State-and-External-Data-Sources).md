@@ -89,7 +89,7 @@ The Actions should be created at [/src/ducks](https://github.com/reach4help/reac
 All actions related to a particular Redux Module must be placed in the actions.ts of that Redux Module.
 
 Actions can be created in a declarative form by dispatching an object.
-The operation/logic that is to be executed when an action is invoked shouldn't be created/written as a separate function. This function should be created in src/externalSources/<sourceName>/<reduxModule>.ts
+The operation/logic that is to be executed when an action is invoked shouldn't be created/written as a separate function. This function should be created in src/externalSources/<[sourceName]>/<[reduxModule]>.ts
 
 with the following properties:
 ### type
@@ -126,7 +126,7 @@ The middleware that enables this feature can be found at [store/middlewares/obse
 
 ## Reducers
 Separate Reducers must be created for each `redux module`.
-Reducers for each Redux module must be created at src/ducks/<redux module name>/reducers.ts
+Reducers for each Redux module must be created at src/ducks/<[redux module name]>/reducers.ts
 
 Once a reducer is created, it must be registered in the `rootReducer` which can be found at [src/ducks/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/ducks/index.ts)
 
