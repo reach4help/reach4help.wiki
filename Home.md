@@ -7,12 +7,12 @@
 
 # General Onboarding Steps
 - [ ] 1. Read [Code of Conduct](Code-of-Conduct)
-- [ ] 1. Check if you're interested in any [issues on GitHub](https://github.com/reach4help/reach4help/issues) or [stories on Jira](https://jira.reach4help.org/browse/REAC). 
-- [ ] 2. Join our [Slack](https://slack.reach4help.org/) (our primary communication channel)
-- [ ] 3. Fill out our [onboarding form](https://airtable.com/shr9WK5lm36pE3ESr) to help us align your skills to our needs (and keep track of all the volunteers).
-- [ ] 4. Read through the [Teams](#teams) Section and decide which team(s) you would like to join. Then follow these steps to get access to the teams
-  - [ ] 4.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams](#teams) Section)
-  - [ ] 4.2 Request to be assigned an issue - If you haven't done it in step 1, go ahead and comment the issue you want to start working, then we can assign you!
+- [ ] 2. Check if you're interested in any [issues on GitHub](https://github.com/reach4help/reach4help/issues) or [stories on Jira](https://jira.reach4help.org/browse/REAC). 
+- [ ] 3. Join our [Slack](https://slack.reach4help.org/) (our primary communication channel)
+- [ ] 4. Fill out our [onboarding form](https://airtable.com/shr9WK5lm36pE3ESr) to help us align your skills to our needs (and keep track of all the volunteers).
+- [ ] 5. Read through the [Teams](#teams) Section and decide which team(s) you would like to join. Then follow these steps to get access to the teams
+  - [ ] 5.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams](#teams) Section)
+  - [ ] 5.2 Request to be assigned an issue - If you haven't done it in step 1, go ahead and comment the issue you want to start working, then we can assign you!
   - [ ] 4.3 Request any contact listed in [Teams](#teams) to add you to JIRA, Google Drive, GitHub (for developers), and team meetings. 
   - [ ] 4.4 If you are a developer, feel free to schedule time with `@Ethan Strominger` using https://calend.ly/ethanstrominger/codewithme for an orientation and/or pair programming.
 - [ ] 5. If you are joining as a developer, read [instructions for contributing](../development/CONTRIBUTING.md).
