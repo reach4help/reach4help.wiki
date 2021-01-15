@@ -6,6 +6,7 @@
 </h3>
 
 # General Onboarding Steps
+- [ ] 1. Read [Code of Conduct](Code-of-Conducct)
 - [ ] 1. Check if you're interested in any [issues on GitHub](https://github.com/reach4help/reach4help/issues) or [stories on Jira](https://jira.reach4help.org/browse/REAC). 
 - [ ] 2. Join our [Slack](https://slack.reach4help.org/) (our primary communication channel)
 - [ ] 3. Fill out our [onboarding form](https://airtable.com/shr9WK5lm36pE3ESr) to help us align your skills to our needs (and keep track of all the volunteers).
