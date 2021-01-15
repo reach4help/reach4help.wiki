@@ -13,8 +13,8 @@
 - [ ] 5. Read through the [Teams](#teams) Section and decide which team(s) you would like to join. Then follow these steps to get access to the teams
   - [ ] 5.1 Express your interest to team leads and ask to join Slack team channel (You can find the team leads Slack account and Slack team channel name in the [Teams](#teams) Section)
   - [ ] 5.2 Request to be assigned an issue - If you haven't done it in step 1, go ahead and comment the issue you want to start working, then we can assign you!
-  - [ ] 4.3 Request any contact listed in [Teams](#teams) to add you to JIRA, Google Drive, GitHub (for developers), and team meetings. 
-  - [ ] 4.4 If you are a developer, feel free to schedule time with `@Ethan Strominger` using https://calend.ly/ethanstrominger/codewithme for an orientation and/or pair programming.
+  - [ ] 5.3 Request any contact listed in [Teams](#teams) to add you to JIRA, Google Drive, GitHub (for developers), and team meetings. 
+  - [ ] 5.4 If you are a developer, feel free to schedule time with `@Ethan Strominger` using https://calend.ly/ethanstrominger/codewithme for an orientation and/or pair programming.
 - [ ] 5. If you are joining as a developer, read [instructions for contributing](../development/CONTRIBUTING.md).
 - [ ] 6. You're all set! For more information, please check out the [Important Resources](#important-resources) Section. 
 
